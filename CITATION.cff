@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using this formalization."
+type: software
+title: "EA-LeJEPA: Lean proofs accompanying the v1.1 preprint"
+version: "1.1"
+authors:
+  - given-names: "Ismaël"
+    family-names: "Monfroy"
+repository-code: "https://github.com/Isthisreel/ea-lejepa-release"
+preferred-citation:
+  type: report
+  authors:
+    - given-names: "Ismaël"
+      family-names: "Monfroy"
+  title: "Identifiability of LeJEPA World Models beyond the Factor-Two Condition: Innovation conditions, class crowding, and a limit of Gaussian alignment"
+  year: 2026

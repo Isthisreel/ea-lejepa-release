@@ -1,0 +1,3 @@
+bwrap: Can't mount proc on /newroot/proc: Permission denied
+error: Child exited with 1
+Resolving dependencies

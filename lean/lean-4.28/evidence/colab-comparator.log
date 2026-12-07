@@ -1,0 +1,49 @@
+Building Challenge
+[landrun:warn] 2026/11/25 11:05:37 not enforced: filesystem restrictions needs ABI v1 (kernel has v0)
+[landrun:warn] 2026/11/25 11:05:37 not enforced: --rw/--rwx on a directory (rename/link across directories) needs ABI v2 (kernel has v0)
+[landrun:warn] 2026/11/25 11:05:37 Landlock is not available on this kernel: the sandbox is disabled entirely
+✔ [2873/2878] Built EaLejepa.Basic (5.7s)
+✔ [2874/2878] Built EaLejepa.Gaussian (4.2s)
+✔ [2875/2878] Built EaLejepa.Lemma1 (6.8s)
+✔ [2876/2878] Built EaLejepa.Theorem2 (7.4s)
+⚠ [2877/2878] Built Challenge (4.0s)
+warning: Challenge.lean:45:8: declaration uses `sorry`
+warning: Challenge.lean:49:8: declaration uses `sorry`
+warning: Challenge.lean:50:8: declaration uses `sorry`
+warning: Challenge.lean:51:8: declaration uses `sorry`
+warning: Challenge.lean:52:8: declaration uses `sorry`
+Build completed successfully (2878 jobs).
+Exporting #[EaLejepa.ae_eq_zero_of_hermiteCoeff_eq_zero, EaLejepa.lemma1, EaLejepa.lemma1_condExp, EaLejepa.theorem2, EaLejepa.theorem2_whitened, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from Challenge
+Building EaLejepa
+[landrun:warn] 2026/11/25 11:06:28 not enforced: filesystem restrictions needs ABI v1 (kernel has v0)
+[landrun:warn] 2026/11/25 11:06:28 not enforced: --rw/--rwx on a directory (rename/link across directories) needs ABI v2 (kernel has v0)
+[landrun:warn] 2026/11/25 11:06:28 Landlock is not available on this kernel: the sandbox is disabled entirely
+✔ [2875/2902] Built EaLejepa.Step1Coeff (7.4s)
+✔ [2876/2902] Built EaLejepa.PolyLp (8.3s)
+✔ [2878/2902] Built EaLejepa.Stationarity (8.5s)
+✔ [2880/2902] Built EaLejepa.HermiteCharFun (12s)
+✔ [2882/2902] Built EaLejepa.Thm2LinAlg (11s)
+✔ [2883/2902] Built EaLejepa.Hermite1D (17s)
+✔ [2884/2902] Built EaLejepa.Reversibility (14s)
+✔ [2885/2902] Built EaLejepa.HermiteSpan (13s)
+✔ [2886/2902] Built EaLejepa.MehlerPointwise (13s)
+✔ [2887/2902] Built EaLejepa.HermiteCompleteness (7.5s)
+✔ [2888/2902] Built EaLejepa.MehlerL2 (8.3s)
+✔ [2889/2902] Built EaLejepa.Axioms (5.9s)
+✔ [2890/2902] Built EaLejepa.Step1 (5.1s)
+✔ [2891/2902] Built EaLejepa.HermiteMulti (8.9s)
+✔ [2892/2902] Built EaLejepa.Mehler (7.9s)
+✔ [2893/2902] Built EaLejepa.Step2 (9.5s)
+✔ [2894/2902] Built EaLejepa.Step3 (6.0s)
+✔ [2895/2902] Built EaLejepa.Lemma1Proof (4.2s)
+✔ [2896/2902] Built EaLejepa.CondExp (11s)
+✔ [2897/2902] Built EaLejepa.Counterexamples (12s)
+✔ [2898/2902] Built EaLejepa.Controls (10s)
+✔ [2899/2902] Built EaLejepa.Theorem2Proof (12s)
+✔ [2900/2902] Built EaLejepa.Theorem2Controls (6.1s)
+✔ [2901/2902] Built EaLejepa (3.8s)
+Build completed successfully (2902 jobs).
+Exporting #[EaLejepa.ae_eq_zero_of_hermiteCoeff_eq_zero, EaLejepa.lemma1, EaLejepa.lemma1_condExp, EaLejepa.theorem2, EaLejepa.theorem2_whitened, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList] from EaLejepa
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!

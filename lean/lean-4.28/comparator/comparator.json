@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "EaLejepa",
+  "theorem_names": [
+    "EaLejepa.ae_eq_zero_of_hermiteCoeff_eq_zero",
+    "EaLejepa.lemma1",
+    "EaLejepa.lemma1_condExp",
+    "EaLejepa.theorem2",
+    "EaLejepa.theorem2_whitened"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

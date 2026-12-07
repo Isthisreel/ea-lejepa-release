@@ -1,0 +1,541 @@
+{
+  "started_utc": "2026-12-07T15:40:09+00:00",
+  "completed_utc": "2026-12-07T17:33:32+00:00",
+  "branch": "Lean 4.28.0",
+  "compilers": [
+    "Lake version 5.0.0-src+7e01a1b (Lean version 4.28.0)",
+    "Lean (version 4.28.0, x86_64-w64-windows-gnu, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)"
+  ],
+  "included_sources_sha256": {
+    "EaLejepa.lean": "49214a48d74221be09a8e99dd4781b6092ac1d6dd45141a34af7d65273270131",
+    "EaLejepa/Axioms.lean": "44684dc4dbf9415d684561c1077e411c081edee9da7f45442fd7768c9fc35a1d",
+    "EaLejepa/Basic.lean": "30a81e5a4a6bf3c227cd076457270c499b9d47382e3db6ce8551de660177ebf1",
+    "EaLejepa/CondExp.lean": "2ff32fc2348a0788e1daff333893fadd7c6cd97dea30ad6a37c4de630cf341fc",
+    "EaLejepa/Controls.lean": "1e18f3b5ef8e8b449c54a21decf1b8ee36bc1cae74a339726839a6f4b5b1aa5f",
+    "EaLejepa/Counterexamples.lean": "5f9d659f6db39e660c1ca0200b6fb1092313b3dfb1dd7dd54b1104aa423537e0",
+    "EaLejepa/Gaussian.lean": "9ccedb3c504abe47119428213683990cd913579c63a18d85a7aee41e70cab927",
+    "EaLejepa/Hermite1D.lean": "158d6c3b258568a133d4f42912f5ba087b3367e6e1746061566ddc67fa1bc428",
+    "EaLejepa/HermiteCharFun.lean": "fe45b310e06d3ef32abc3f61691d4788f6d7d1a53564e91bb53abc90b1346db9",
+    "EaLejepa/HermiteCompleteness.lean": "3095d9a5515b76e81678bcff953473539fac105d6f0b0f0d546bb5b409ed9016",
+    "EaLejepa/HermiteMulti.lean": "5f982c44a5a657efedc6cda1a7bda30467dbe9fa8c4862efeede03c5984dab5f",
+    "EaLejepa/HermiteSpan.lean": "a24e2ec54e528b03fbdc1a843d90d7ac3f60ec9a877858d43cac2317a4413389",
+    "EaLejepa/Lemma1.lean": "721345ebfa7741cba7770cc99b3689df3e55aea19723ff605a8c5c2dfe451b73",
+    "EaLejepa/Lemma1Proof.lean": "b0d306eb551918d684106be79ac056c6ff614a85652b269800bbf9abfe1e84b1",
+    "EaLejepa/Mehler.lean": "c2e9a092d88fad221308c9c390c36d67ba9a7b1c21d23fae8024c4084117b6f2",
+    "EaLejepa/MehlerL2.lean": "3d43d24e269506605212a91d6cde9a94857da3ad08be20b5e992cbbfbefb9d36",
+    "EaLejepa/MehlerPointwise.lean": "8eee41a8ce11cc33cf8f801ef56de9bc0ce0d7309c34f3ea272a99faf527ca90",
+    "EaLejepa/PolyLp.lean": "3cb530b68ed970e6abc7e75eb6f79e39b01a3db81805250480aa22d955bb172f",
+    "EaLejepa/Reversibility.lean": "78c456061b3bccb82ef12ce585e14654a73541042eddc6488c6589dfd2b0d1ac",
+    "EaLejepa/Stationarity.lean": "deccdca80c13a3430255b7eba686ea1572bc9a37ea209e6026bb587ad90965ba",
+    "EaLejepa/Step1.lean": "ef70e8b3a738caefe9137bd2943da6a279a2ff6b8e6e1942e16524b5babaeb45",
+    "EaLejepa/Step1Coeff.lean": "c16ccea8b8654edadfcc27a62a283976083ca242de1f764f84d0ef9d560e1f6b",
+    "EaLejepa/Step2.lean": "332054fe3ca4d127824d5ba52a77296386ce7b373ead48cde23b9be91230a64a",
+    "EaLejepa/Step3.lean": "b54fe5ce136aebddaee52b5c2eead3d51f561c9c524debb8b451ade66561756c",
+    "EaLejepa/Theorem2.lean": "5fdc8f7db71dcf926584f0e0f7690198b7f457952a5eb369b07870cd30001a2a",
+    "EaLejepa/Theorem2Controls.lean": "e1be8bba514f4ea311aa9f20d5a33e131ee65d48a192f5e5680591392904d1ba",
+    "EaLejepa/Theorem2Proof.lean": "3ea4ba38ebcb78b4f445f05b5e5e6439cd79fa345b0bc0d18d075e432188dcba",
+    "EaLejepa/Thm2LinAlg.lean": "cff2751af2a4e15dfc39758d7f2c6d6bc3503877c82c00f10f9880832136a84d",
+    "HermiteBridge.lean": "645fa0bdfafd14aaffc942fac9467f60492ca6046b4e20646f4881e39a570e26",
+    "HermiteMehler.lean": "02e5379e89e15e70f69c4df3c7c4a5c26cbb53f7be90f81a90ba9163f8ee6638",
+    "audit/PrintAxioms.lean": "e5c3ed51cfed01f0f548c872f702d1b5a3382c3f0523e579794bec111a12a8c8",
+    "audit/PrintReleaseAxioms.lean": "132055f782ed9eba82e936fd65a5d8435020e999d85ac3a0999e1cfd640ae077",
+    "audit/RejeuEconome.lean": "9ff4e1566bd8c48ccbe9f0c974b122dd5a3697aadec5cd0b680c5157e28f94ca",
+    "audit/RejeuModule.lean": "90446be0581e8694d76e5ce4740c964694f36f4459cbc8026c0f5558ad48ecc2",
+    "comparator/Challenge.lean": "e518f4a10931c4121e71bebe978d20730eaed1d69c179cd47101a44e71bc85a6",
+    "lake-manifest.json": "e25dea350cf3c05bb3ca112a9cbc0166b6501d763b3eecf8e6c6cac08bdfe0fd",
+    "lakefile.lean": "9b56aace12a9ad4532ce8e0ee5b8d167b4528ff8633b09b2df6031544ef68fef",
+    "lean-toolchain": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028"
+  },
+  "pr_hermite_blob_sha1": "f3aeb159a6989e37940d87a58a4024378216e162",
+  "excluded_initial_artifacts": {
+    ".lake\\build": 0,
+    ".lake\\packages\\lejepa\\lean\\.lake\\build": 0
+  },
+  "built_module_oleans_sha256": {
+    "EaLejepa.lean": "be7426737330c357851d388c7ece6a5fbed088eab4692246bd2c94f9e25d2854",
+    "EaLejepa/Axioms.lean": "4ff37b7bbd64feaec458c0a4193ed9f77cae754d7e95a9bdfc6d18e17a2bf00e",
+    "EaLejepa/Basic.lean": "6b509920777d4e97714a542c30a6763dce33f0da7962a45763c562a8a0b520e2",
+    "EaLejepa/CondExp.lean": "ffa7ecef869578115b6251549534feeb3c09b0930deec6f68e49d5511f751bbe",
+    "EaLejepa/Controls.lean": "f10d81874ca82f71adbef0516aba49c730c7dd86d844382026fdc62c7e3ccb7a",
+    "EaLejepa/Counterexamples.lean": "b70cdb36fca9fee8f2f9bead5bc34fd83399fc2254060f77825a47ea8578c767",
+    "EaLejepa/Gaussian.lean": "b255e521ea114cbcc8bea47960aae07a9579c115e604fb85708e79402de2a37d",
+    "EaLejepa/Hermite1D.lean": "ee9f6b47e5f137a6e94dc57693c6c44074164ddbf17d2c9ee7306e7d8a495849",
+    "EaLejepa/HermiteCharFun.lean": "bf83c1eddfecd60b4c3d6e449417bf7c45c377e0cafca6e96922e2d4560cddf4",
+    "EaLejepa/HermiteCompleteness.lean": "e39f49a4dfb5ae617ac40a2f8b7898ddc2bd8dcf984af77d108537b9ddafd512",
+    "EaLejepa/HermiteMulti.lean": "8c8cb62c97ac7304fafabff4f77457a55567b93c18f0931143e0c482c0009563",
+    "EaLejepa/HermiteSpan.lean": "257ebc1639a8995709c3eff37ef793638fa447e3e1d9471183a13cf32f06d05c",
+    "EaLejepa/Lemma1.lean": "ff5f63f4388429a219bb716cb571d0a9e4f6500146831b20dd1ac7a6674590ee",
+    "EaLejepa/Lemma1Proof.lean": "ab71c44a638fa490653faee14049ccd410a09ad31a18f9dacae1b15d9c4676bf",
+    "EaLejepa/Mehler.lean": "c518bff0e13f983bb277643ec8e4afacf2a21076bebea95a060c3e9cd2ea7517",
+    "EaLejepa/MehlerL2.lean": "de98009a79509ee28282a9d09c230e230fa576b67751457a4093a0b977ed7559",
+    "EaLejepa/MehlerPointwise.lean": "2fdddb160a5dfc771e0b1722997dbbf76da2481fa4ea1c40bfde99026b16d68c",
+    "EaLejepa/PolyLp.lean": "ec56867a3109c9d361ca7fe62a8ba1e4d6da4f5f3316c6a5fc565e121f074467",
+    "EaLejepa/Reversibility.lean": "e91cc0768521a9f32bfce12ccb1dd16971b21f880fa32e994b5303cd17d2da54",
+    "EaLejepa/Stationarity.lean": "f2bebb49d1ff57264bc40f9387b1ad0b8d7dbccb5642aa8d2cb04b31f45d1b40",
+    "EaLejepa/Step1.lean": "8d7dfbb05b72a8d98fae28ea9ed47460558273184fabf7ba3c5ed5322a958ff6",
+    "EaLejepa/Step1Coeff.lean": "65438dfdf5f1c76911022fd664e01e6830f42d1562beeea2d2c22f5ea0142279",
+    "EaLejepa/Step2.lean": "67ba98f2f47f821336ae175a11b2a447e63cfde7e2e13e21133f91dcd56aa94f",
+    "EaLejepa/Step3.lean": "53f3f61ab7f839e68d2209b1db8f428a2235faf891346794fc0d49d41615a298",
+    "EaLejepa/Theorem2.lean": "d4b377d6b5bd682affbc0feccc60e25c61a1437e9ff1d6758f2a0eb92da6c525",
+    "EaLejepa/Theorem2Controls.lean": "5b3379f0b3e2efa84a76394ee24a3d6052cc3eefec8bd8e255cbc5d8649cfbcb",
+    "EaLejepa/Theorem2Proof.lean": "6bcf8c0855f6c3f1d5048dfcc943351ff8119fc14676afc66423c301d0bac3c3",
+    "EaLejepa/Thm2LinAlg.lean": "d6ea8ef0e9036137d5fd00719f463af0599948530f4dec0bd2b585c11f0a5da9",
+    "HermiteBridge.lean": "688cf4d7424944b94296ee803413857f757d516f30d159ec2e07501a0596e9ca",
+    "HermiteMehler.lean": "22de78face6b638df0a7c778096b29f7b28aabd9d78a4999b98ea901666f8ce3",
+    "public-pr/LeJEPA/Hermite.lean": "39906232df7cafdbed066465511cefdec2df6321a67c017cf73122433f2acfde"
+  },
+  "commands": [
+    {
+      "command": "lake --version",
+      "exit_code": 0,
+      "wall_seconds": 0.22,
+      "output_sha256": "ad3249d6cc378ec1ef9d9447e4968b2c656a9e4cc567d06df5ce5bb12a1d6c05"
+    },
+    {
+      "command": "lean --version",
+      "exit_code": 0,
+      "wall_seconds": 0.25,
+      "output_sha256": "c610244bd43315ad303a173105c42ffd06b9a1f27c79f773c7e1bd92bb780161"
+    },
+    {
+      "command": "lake build",
+      "exit_code": 0,
+      "wall_seconds": 5813.92,
+      "output_sha256": "f34b646c27ef0f1dbfdf696e4155fe16dc42572dd0f521aaece6744c50ed63c1"
+    },
+    {
+      "command": "lake env lean audit/PrintReleaseAxioms.lean",
+      "exit_code": 0,
+      "wall_seconds": 988.77,
+      "output_sha256": "73a65b443d42ef367cb54d113fa95bb365f9018d0ba3104dacf7130051fa6443"
+    }
+  ],
+  "axioms": {
+    "EaLejepa.ae_eq_zero_of_hermiteCoeff_eq_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.levelSet_finite": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step1_coeff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step1_coeff_eigenSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.ouStep_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.condMeanZero_iff_transitionOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step1_eigenSupport": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.integral_normHermite_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.integral_hermiteMulti_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.step3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.transitionOp_hermiteMulti": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.counterexample_he2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.counterexample_mix": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_converse": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_hypotheses_satisfiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.condExp_comap_fst_ae_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.condMeanZeroCE_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.condSecondMomentConstCE_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_condExp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.hermiteCoeff_transitionOp_hermiteSum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_nonvacuous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_hypothesis_ii_needed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.lemma1_hypothesis_i_needed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.hermiteCoeff_transitionOp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.ouPair_measurePreserving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.linearIndependent_of_gram_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.exists_classEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.block_mem_orthogonalGroup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.output_linear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.covMatrix_eq_gram": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2_whitened": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2_conclusion1_needs_H3": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2_H3_needed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2_PiS_needs_whitening": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.theorem2_hypotheses_satisfiable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.not_ae_const_of_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.var_pos_of_det_ne_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.integral_eq_zero_of_condMeanZero_of_not_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.output_linear_of_not_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "EaLejepa.output_linear_of_var_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.linear_of_degree_one_ae": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.linear_of_degree_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.hlin_for_PR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.coeff_isoTransition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.hasSum_hermiteCoeff_mul": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.hasSum_isotropic_mehler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.hcorr_eq_for_PR": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HermiteBridge.identifiability_for_isotropicPair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "public_dependencies": [
+    {
+      "url": "https://github.com/Zetetic-Dhruv/lejepa-identifiability",
+      "type": "git",
+      "subDir": "lean",
+      "scope": "",
+      "rev": "c0025e9792f1a994b5f5f9c591180af6f413cefe",
+      "name": "lejepa",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "c0025e9792f1a994b5f5f9c591180af6f413cefe",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "type": "git",
+      "subDir": null,
+      "scope": "",
+      "rev": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+      "name": "mathlib",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.28.0",
+      "inherited": false,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/plausible",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "55c8532eb21ec9f6d565d51d96b8ca50bd1fbef3",
+      "name": "plausible",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843",
+      "name": "LeanSearchClient",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/import-graph",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "85b59af46828c029a9168f2f9c35119bd0721e6e",
+      "name": "importGraph",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+      "name": "proofwidgets",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v0.0.87",
+      "inherited": true,
+      "configFile": "lakefile.lean"
+    },
+    {
+      "url": "https://github.com/leanprover-community/aesop",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "f642a64c76df8ba9cb53dba3b919425a0c2aeaf1",
+      "name": "aesop",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/quote4",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "b8f98e9087e02c8553945a2c5abf07cec8e798c3",
+      "name": "Qq",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "master",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover-community/batteries",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover-community",
+      "rev": "495c008c3e3f4fb4256ff5582ddb3abf3198026f",
+      "name": "batteries",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "main",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    },
+    {
+      "url": "https://github.com/leanprover/lean4-cli",
+      "type": "git",
+      "subDir": null,
+      "scope": "leanprover",
+      "rev": "4f10f47646cb7d5748d6f423f4a07f98f7bbcc9e",
+      "name": "Cli",
+      "manifestFile": "lake-manifest.json",
+      "inputRev": "v4.28.0",
+      "inherited": true,
+      "configFile": "lakefile.toml"
+    }
+  ],
+  "isolation": "Fresh project and PR output trees. Only pinned public dependency caches were seeded. Git transport is restricted to file, network proxies disabled with a loopback sink, and the compiler environment contains no authentication or inherited Lean path.",
+  "public_proofwidgets_js": {
+    "tag": "v0.0.87",
+    "commit": "be3b2e63b1bbf496c478cef98b86972a37c1417d",
+    "archive_sha256": "ce3f6cd33c49b0b6e177cb2aba77be3a39988db0d6bec9dd6119413e260ac725",
+    "url": "https://github.com/leanprover-community/ProofWidgets4/releases/download/v0.0.87/ProofWidgets4.tar.gz"
+  },
+  "lake_status": "Build completed successfully (2910 jobs).",
+  "lake_module_timings": {
+    "EaLejepa.Basic": "265s",
+    "EaLejepa.Step1Coeff": "85s",
+    "EaLejepa.Thm2LinAlg": "97s",
+    "EaLejepa.HermiteCharFun": "144s",
+    "LeJEPA.Hermite": "88s",
+    "Mathlib.Analysis.Normed.Lp.lpSpace": "166s",
+    "EaLejepa.Gaussian": "223s",
+    "Mathlib.Analysis.InnerProductSpace.l2Space": "134s",
+    "EaLejepa.Theorem2": "113s",
+    "EaLejepa.Lemma1": "95s",
+    "EaLejepa.PolyLp": "896s",
+    "EaLejepa.Stationarity": "223s",
+    "EaLejepa.Hermite1D": "118s",
+    "EaLejepa.Reversibility": "239s",
+    "EaLejepa.HermiteSpan": "153s",
+    "EaLejepa.MehlerPointwise": "174s",
+    "EaLejepa.HermiteCompleteness": "362s",
+    "EaLejepa.MehlerL2": "406s",
+    "EaLejepa.Axioms": "171s",
+    "EaLejepa.Step1": "114s",
+    "EaLejepa.HermiteMulti": "99s",
+    "EaLejepa.Mehler": "115s",
+    "EaLejepa.Step2": "105s",
+    "EaLejepa.Step3": "91s",
+    "EaLejepa.Lemma1Proof": "86s",
+    "EaLejepa.Counterexamples": "86s",
+    "HermiteBridge": "143s",
+    "EaLejepa.CondExp": "101s",
+    "EaLejepa.Theorem2Proof": "98s",
+    "EaLejepa.Controls": "85s",
+    "HermiteMehler": "125s",
+    "EaLejepa.Theorem2Controls": "95s",
+    "EaLejepa": "88s"
+  },
+  "prior_dependency_check": "The first attempt stopped at proofwidgets/widgetJsAll before generating any project or PR oleans. Seeding the official JS bundle resolved this dependency."
+}

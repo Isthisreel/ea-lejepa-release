@@ -1,0 +1,50 @@
+{
+  "lean": "4.28.0",
+  "mathlib_commit": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "source_modules": 28,
+  "axioms_audit": {
+    "count": 44,
+    "central": {
+      "EaLejepa.ae_eq_zero_of_hermiteCoeff_eq_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EaLejepa.lemma1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EaLejepa.lemma1_condExp": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EaLejepa.theorem2": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "EaLejepa.theorem2_whitened": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "allowed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "project_axioms": [],
+    "sorryAx": false
+  },
+  "kernel_replay_modules": 28,
+  "kernel_replay_declaration_occurrences": 365,
+  "fresh_axiom_and_kernel_logs": "2026-12-02",
+  "run_environment": "Windows, native Lean",
+  "colab_comparator_date": "2026-11-25",
+  "git_base": "e0e8f4a9aec4a24e761061ae1c8c57c0f9c55a04",
+  "patch_sha256": "567484277d35276f4e48b02c3c43c4ee96aaada65253eb66f4ccfee2e157e0cb",
+  "distinct_declarations_in_2026_12_02_replay": 361
+}

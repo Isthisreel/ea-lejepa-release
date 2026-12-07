@@ -1,0 +1,35 @@
+DUP EaLejepa.MehlerPointwise: EaLejepa.ouStep.eq_1; typeExact=true; proofExact=true; typeAlpha=true; proofAlpha=true
+DUP EaLejepa.MehlerPointwise: EaLejepa.ouCoeff.eq_1; typeExact=true; proofExact=true; typeAlpha=true; proofAlpha=true
+DUP EaLejepa.MehlerPointwise: EaLejepa.rate.eq_1; typeExact=true; proofExact=true; typeAlpha=true; proofAlpha=true
+DUP EaLejepa.MehlerPointwise: EaLejepa.eigenvalue.eq_1; typeExact=true; proofExact=true; typeAlpha=true; proofAlpha=true
+Preflight: 365 occurrences; 361 distinct names; 4 repeated occurrences; 28 modules
+Importing 20 external imports once for 28 project modules
+EaLejepa.Basic: 8 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Step1Coeff: 22 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Gaussian: 13 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Stationarity: 3 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Reversibility: 8 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.PolyLp: 22 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Hermite1D: 43 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.MehlerPointwise: 20 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.MehlerL2: 2 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.HermiteCharFun: 3 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.HermiteSpan: 25 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.HermiteCompleteness: 4 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Axioms: 0 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Step1: 11 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Lemma1: 3 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.HermiteMulti: 49 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Step2: 9 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Step3: 9 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Lemma1Proof: 3 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Mehler: 4 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Counterexamples: 31 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.CondExp: 14 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Controls: 12 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Thm2LinAlg: 11 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Theorem2: 5 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Theorem2Proof: 25 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa.Theorem2Controls: 6 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+EaLejepa: 0 constants replayed OK; axioms=[]; unsafe/partial skipped=[]; missing=[]
+Completed replay: 365 occurrences; 361 distinct names; 4 fresh-name rechecks; 28 modules
