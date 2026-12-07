@@ -43,6 +43,10 @@ python3 ../verify_axioms.py audit/PrintReleaseAxioms.lean fresh-release-axioms.l
 
 The [companion guide](lean/README.md) maps statements in the paper to Lean declarations and gives the 4.35 build instructions.
 
+## License and permissions
+
+On public release, the author's original paper content is licensed under CC BY 4.0. Anyone, including an industrial lab, may download and compile the Lean companion, run independent checks and report the results. Other rights in the author's companion files are reserved. The notice gives the full terms and the separate credit for Figure C.2. [License and permissions](LICENSE.md)
+
 ## Citation
 
 Ismaël Monfroy (2026). *Identifiability of LeJEPA World Models beyond the Factor-Two Condition: Innovation conditions, class crowding, and a limit of Gaussian alignment*. Preprint v1.1. [Citation metadata](CITATION.cff)
