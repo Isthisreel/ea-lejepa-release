@@ -18,11 +18,30 @@ Why do different rates matter for LeJEPA? In a stationary Gaussian Ornstein–Uh
 
 If the outputs have finite fourth moments and their number equals the latent dimension, full-rank output covariance then guarantees recovery of every latent direction, for any spread of rates. The ambiguity is a permutation of the outputs and an invertible change of basis within each equal-rate group. [Theorem 2](lean/lean-4.28/EaLejepa/Theorem2Proof.lean)
 
-**A limit of pure alignment — proved on paper (Appendix A.8).** In two dimensions, at a speed ratio of four and for sufficiently short prediction horizons, the paper constructs a smooth nonlinear change of coordinates that preserves the standard Gaussian law and achieves strictly lower alignment loss than every orthogonal linear encoder.
+**A limit of pure alignment — proved on paper (Appendix A.8).** In two dimensions, a smooth, invertible nonlinear encoder preserves the standard Gaussian law yet achieves lower alignment loss than every orthogonal linear encoder. The construction works for sufficiently short horizons at a rate ratio of four and on an interval immediately below four.
 
-**Training — experimental result (§5).** Training uses a surrogate for the conditional moments above. At a speed ratio of six and ten times the inherited SIGReg weight, all three matched seeds passed the recovery criteria with the innovation term. The same three passed when it was removed. How to enforce the theorem’s population conditions from finite observations remains open.
+### What happened in training?
+
+I extended the training objective while keeping the original encoder architecture and training budget. The theorem uses exact conditional moments at one horizon. The experiment uses a weaker penalty on sample correlations at three horizons (1, 2 and 8 times the base step). The simulated world has four latent coordinates with rates `(1, 1, 3, 6)`. Recovery is scored against the known latent variables (§5).
+
+| Setting at rate ratio 6 | Passed the recovery criteria |
+| --- | ---: |
+| Regularized ZCA at the inherited weight | 0 of 15 runs |
+| 10× SIGReg weight, with the innovation term | 3 of 3 matched seeds |
+| 10× SIGReg weight, without the innovation term | 3 of 3 matched seeds |
+| 10× SIGReg weight, with the term, including three additional seeds | 5 of 6 distinct seeds |
+
+The same three seeds passed with and without the term. This comparison leaves its added benefit unresolved. Whether a training objective can reliably enforce the theorem’s population conditions from finite observations remains open.
+
+## Reading the Lean proofs
+
+**Documentation note · 12 December 2026.** Some [status comments](lean/lean-4.28/EaLejepa/Lemma1Proof.lean#L20) in both archived projects still describe Hermite completeness as an axiom. The release [proves completeness](lean/lean-4.28/EaLejepa/HermiteCompleteness.lean#L58). The [4.28 audit](lean/lean-4.28/evidence/release-axioms.log) and [4.35 audit](lean/lean-4.35/evidence/axioms.log) list only `propext`, `Classical.choice` and `Quot.sound`. The 52 entries in the combined 4.28 audit cover 44 paper declarations and eight integration declarations.
+
+A [comment in Theorem2.lean](lean/lean-4.28/EaLejepa/Theorem2.lean#L70-L72) refers to an earlier draft of Appendix A.2. In [v1.1](artifacts/Monfroy_Identifiability_of_LeJEPA_World_Models_v1.1.pdf), the first conclusion explicitly requires positive variance for every output alongside (H1) and (H2). Full-rank covariance (H3) implies this requirement.
 
 ## Reproduce the formal results
+
+The [v1.1 release](https://github.com/Isthisreel/ea-lejepa-release/releases/tag/v1.1) includes the paper, the Lean sources and SHA-256 checksums. The commands below check the formal results. Appendix A.8 gives the analytical argument for the alignment counterexample. Section 5 describes the training protocol and reports the results. The release does not include the training scripts, runnable experiment configurations or raw training logs.
 
 The companion contains two standalone Lake projects with pinned public dependencies. Lean verifies the recovery lemma and identifiability theorem in both. The 4.28 project also proves the isotropic Gaussian correlation identity and degree-one linearity discussed in §8.
 
